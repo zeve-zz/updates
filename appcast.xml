@@ -3,6 +3,33 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.05</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>What's new</h3>
+<ul><li>
+Hide the reading pane: uncheck View › Show Reading Pane to see just your mailboxes and the message list. Double-click a message to open it in its own window. Clicking around the list no longer marks anything read until you open it.
+</li><li>
+Sort the message list from View › Sort By: Date, Unread First or Starred First. Pinned conversations stay on top.
+</li><li>
+Send Now: while a message is waiting to send, click Send Now under Undo Send to send it right away.
+</li><li>
+In dark mode, unread messages get a light tint as well as bold text, so they stand out.
+</li><li>
+Messages in an expanded conversation now sit indented under it, so it's clear they belong to it.
+</li></ul>
+<h3>Bug fixes</h3>
+<ul><li>
+Fixed the feedback form shifting left while typing, which hid the start of the message.
+</li></ul>]]></description>
+            <pubDate>Fri, 27 Nov 2026 11:14:31 -0500</pubDate>
+            <sparkle:version>95</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.05</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.05/Normal.Mail.1.0.89.05.zip" length="9237146" type="application/octet-stream" sparkle:edSignature="oMNo667L1OJaOt4nHg+eEOuUXKzp8OFlXSdiaOTVXU7+1Gd2sN3t754ZJ1tGH564tXANn0Qdc7SuzVFICLKDAA=="/>
+        </item>
+        <item>
             <title>1.0.89.04</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -51,33 +78,6 @@ Normal Mail checks for updates every hour instead of once a day, and no longer a
             <sparkle:shortVersionString>1.0.89.03</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.03/Normal.Mail.1.0.89.03.zip" length="9189218" type="application/octet-stream" sparkle:edSignature="TXH7CFHLYrDt3Yh1BnTK6ZOhNxeiUH8s+Yfpy5YHorPGh9b4Rij4IqUeiF/8Vv+b6d+RuiVqAIWuX6/pOJaYDQ=="/>
-        </item>
-        <item>
-            <title>1.0.89.02</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>What's new</h3>
-<ul><li>
-<strong>Reply from the notch, with Undo.</strong> After you send a reply from the notch, it shows "Sending…" for a few seconds with an Undo button, then "Sent". If it can't send, your reply stays in the field so you can try again.
-</li><li>
-<strong>Keyboard shortcuts in the sidebar.</strong> ⌘2 opens Starred and ⌘3 opens Needs Reply, next to ⌘1 for the Inbox. Hold ⌘ for a moment to see them in the sidebar.
-</li><li>
-All Inboxes, All Starred and Needs Reply now sit under their own "All Accounts" heading.
-</li></ul>
-<h3>Improvements</h3>
-<ul><li>
-Every row in the sidebar now has the same layout, so icons and names line up, including the Tools group.
-</li><li>
-Large unread counts are shortened (42.9K) so they no longer squeeze mailbox names.
-</li><li>
-The sidebar can't be made so narrow that names get cut off.
-</li></ul>]]></description>
-            <pubDate>Fri, 13 Nov 2026 15:01:43 -0500</pubDate>
-            <sparkle:version>92</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.02</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.02/Normal.Mail.1.0.89.02.zip" length="9168887" type="application/octet-stream" sparkle:edSignature="kRlJNaaCGGUSA63whG7ikdiAGCzgmEBO0zp0Ay2ilJS/5XKP5JKN7eshA8CoorCwQl6bExtk+n96xA09WEI/Dg=="/>
         </item>
     </channel>
 </rss>
