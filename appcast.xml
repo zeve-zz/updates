@@ -3,6 +3,33 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.06</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>What's new</h3>
+<ul><li>
+The new senders banner above the message list now has a ✕ to hide it. It comes back only when someone new writes to you.
+</li></ul>
+<h3>Bug fixes</h3>
+<ul><li>
+Fixed clicks that stopped working after expanding a conversation in the message list on macOS 27. Rows, buttons and window resizing could all stop responding until the app was restarted.
+</li><li>
+Clicking in the message list now moves the keyboard there too, so arrow keys and shortcuts act on the list you clicked.
+</li><li>
+Switching mailboxes now clears the search field instead of leaving old search text behind.
+</li><li>
+Fixed the Contacts window's search field flashing when the window opens.
+</li><li>
+Fixed the Translate popup sometimes opening on the wrong message.
+</li></ul>]]></description>
+            <pubDate>Fri, 27 Nov 2026 21:14:47 -0500</pubDate>
+            <sparkle:version>96</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.06</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.06/Normal.Mail.1.0.89.06.zip" length="9279980" type="application/octet-stream" sparkle:edSignature="joocTIMBKEg7ND4DnmhU+nKOfFEWv9ouetmRDo7+OHhIqijedz0onhkv1qarilHtqPzZnMA9GHpWj58bbY3DDg=="/>
+        </item>
+        <item>
             <title>1.0.89.05</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -55,29 +82,6 @@ Fixed the Attachments list being empty.
             <sparkle:shortVersionString>1.0.89.04</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.04/Normal.Mail.1.0.89.04.zip" length="9202356" type="application/octet-stream" sparkle:edSignature="5S5Vj8o8xCgoZ/BBulOtNEmBFSuzMLSTfO/13lWvF1peYbjwEJKrhrS4yy+4yJ0hkC+7C+g+VPpJZlDEOhSPAA=="/>
-        </item>
-        <item>
-            <title>1.0.89.03</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>What's new</h3>
-<ul><li>
-<strong>Automatically install updates.</strong> A new switch in Settings › Updates. New versions download in the background and install the next time you quit. Normal Mail never quits or restarts on its own.
-</li><li>
-<strong>Know when an update is ready.</strong> Once an update has downloaded, a notification says so, with a Restart Now button. The Normal Mail menu and Settings › Updates offer Restart Now too. If you never quit, you get a reminder once a day.
-</li></ul>
-<h3>Improvements</h3>
-<ul><li>
-You now get a notification when a new version is out, even if Normal Mail is in the background. Before, the update window waited until you next switched to the app.
-</li><li>
-Normal Mail checks for updates every hour instead of once a day, and no longer asks whether to check automatically.
-</li></ul>]]></description>
-            <pubDate>Sun, 15 Nov 2026 07:29:57 -0500</pubDate>
-            <sparkle:version>93</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.03</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.03/Normal.Mail.1.0.89.03.zip" length="9189218" type="application/octet-stream" sparkle:edSignature="TXH7CFHLYrDt3Yh1BnTK6ZOhNxeiUH8s+Yfpy5YHorPGh9b4Rij4IqUeiF/8Vv+b6d+RuiVqAIWuX6/pOJaYDQ=="/>
         </item>
     </channel>
 </rss>
