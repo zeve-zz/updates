@@ -3,6 +3,31 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.07</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>What's new</h3>
+<ul><li>
+Sort By › Starred First and Unread First now bring up all your starred or unread mail, not only what was already loaded in the list. A "Finding starred mail…" row shows while it looks.
+</li><li>
+With the reading pane hidden, the toolbar keeps only the buttons that act on the selected messages.
+</li><li>
+Updates now download when you click Install Update, so you always get the newest version instead of one that was downloaded earlier.
+</li><li>
+The license check now includes the app's version number, so we know which versions testers are running.
+</li></ul>
+<h3>Bug fixes</h3>
+<ul><li>
+Fixed a sent reply sometimes leaving its draft behind, shown as "Draft" next to the sent message.
+</li></ul>]]></description>
+            <pubDate>Wed, 02 Dec 2026 11:23:49 -0500</pubDate>
+            <sparkle:version>97</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.07</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.07/Normal.Mail.1.0.89.07.zip" length="9308745" type="application/octet-stream" sparkle:edSignature="vt87PgDW9cqMQ/Fn6w3wLuuiT53x38po+H9K3M2dj04Ul8PsVtM3te6eA/z2xMuOkjhGkcQ4Bnbu+UFQL2UUBQ=="/>
+        </item>
+        <item>
             <title>1.0.89.06</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -55,33 +80,6 @@ Fixed the feedback form shifting left while typing, which hid the start of the m
             <sparkle:shortVersionString>1.0.89.05</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.05/Normal.Mail.1.0.89.05.zip" length="9237146" type="application/octet-stream" sparkle:edSignature="oMNo667L1OJaOt4nHg+eEOuUXKzp8OFlXSdiaOTVXU7+1Gd2sN3t754ZJ1tGH564tXANn0Qdc7SuzVFICLKDAA=="/>
-        </item>
-        <item>
-            <title>1.0.89.04</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>Improvements</h3>
-<ul><li>
-Attachments hides files nobody really sent: calendar invite files, email signature files, Outlook's winmail.dat and the tiny logos in people's signatures. Each file now shows once per conversation.
-</li><li>
-The same clutter no longer shows in the message list or a conversation, and isn't carried along when you forward. Invites you forward still go with the message.
-</li><li>
-Tools windows open at a sensible size.
-</li><li>
-The Privacy Mode button in the toolbar has a cleaner icon.
-</li><li>
-Your license is now checked by Normal Mail's own server, and once a day while the app is open, not only when it starts.
-</li></ul>
-<h3>Bug fixes</h3>
-<ul><li>
-Fixed the Attachments list being empty.
-</li></ul>]]></description>
-            <pubDate>Wed, 18 Nov 2026 11:29:40 -0500</pubDate>
-            <sparkle:version>94</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.04</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.04/Normal.Mail.1.0.89.04.zip" length="9202356" type="application/octet-stream" sparkle:edSignature="5S5Vj8o8xCgoZ/BBulOtNEmBFSuzMLSTfO/13lWvF1peYbjwEJKrhrS4yy+4yJ0hkC+7C+g+VPpJZlDEOhSPAA=="/>
         </item>
     </channel>
 </rss>
