@@ -3,6 +3,27 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.08</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+Fixed saving a signature in Settings › Signatures, which could fail with "GIDSignIn error -9".
+</li><li>
+New setting in Settings › Signatures to leave out the "--" line above your signature.
+</li><li>
+New setting in Settings › General › Replying to hide the reply box under conversations. With it off, Reply always opens a compose window.
+</li><li>
+In a conversation opened in its own window, ticking a label in the label picker now applies it right away, instead of only after closing the picker.
+</li></ul>]]></description>
+            <pubDate>Fri, 04 Dec 2026 10:29:29 -0500</pubDate>
+            <sparkle:version>98</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.08</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.08/Normal.Mail.1.0.89.08.zip" length="9328362" type="application/octet-stream" sparkle:edSignature="Rwa47s6F1ugQn9HgbZnRSld3vGjz+RI1ujiQxkdZZ+L+TDVkwGpgKLGZDFQkaG7iUuk7IzdI/TFBmoLobslhCQ=="/>
+        </item>
+        <item>
             <title>1.0.89.07</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -53,33 +74,6 @@ Fixed the Translate popup sometimes opening on the wrong message.
             <sparkle:shortVersionString>1.0.89.06</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.06/Normal.Mail.1.0.89.06.zip" length="9279980" type="application/octet-stream" sparkle:edSignature="joocTIMBKEg7ND4DnmhU+nKOfFEWv9ouetmRDo7+OHhIqijedz0onhkv1qarilHtqPzZnMA9GHpWj58bbY3DDg=="/>
-        </item>
-        <item>
-            <title>1.0.89.05</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>What's new</h3>
-<ul><li>
-Hide the reading pane: uncheck View › Show Reading Pane to see just your mailboxes and the message list. Double-click a message to open it in its own window. Clicking around the list no longer marks anything read until you open it.
-</li><li>
-Sort the message list from View › Sort By: Date, Unread First or Starred First. Pinned conversations stay on top.
-</li><li>
-Send Now: while a message is waiting to send, click Send Now under Undo Send to send it right away.
-</li><li>
-In dark mode, unread messages get a light tint as well as bold text, so they stand out.
-</li><li>
-Messages in an expanded conversation now sit indented under it, so it's clear they belong to it.
-</li></ul>
-<h3>Bug fixes</h3>
-<ul><li>
-Fixed the feedback form shifting left while typing, which hid the start of the message.
-</li></ul>]]></description>
-            <pubDate>Fri, 27 Nov 2026 11:14:31 -0500</pubDate>
-            <sparkle:version>95</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.05</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.05/Normal.Mail.1.0.89.05.zip" length="9237146" type="application/octet-stream" sparkle:edSignature="oMNo667L1OJaOt4nHg+eEOuUXKzp8OFlXSdiaOTVXU7+1Gd2sN3t754ZJ1tGH564tXANn0Qdc7SuzVFICLKDAA=="/>
         </item>
     </channel>
 </rss>
