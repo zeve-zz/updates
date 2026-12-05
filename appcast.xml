@@ -3,6 +3,43 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.09</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+Archive now works in a conversation opened in its own window. It archives the conversation and closes the window, like Trash.
+</li><li>
+Snooze in a conversation's own window: a new toolbar button, and Message › Snooze now works there too.
+</li><li>
+Right-click a conversation in the list to Archive, Snooze or Label it without opening it.
+</li><li>
+Copy Link: right-click a conversation (or use Message › Copy Link) to copy a Gmail link that opens it on the web, or a Normal Mail link that opens it in the app. Handy in task managers and notes.
+</li><li>
+Replying to a message with attachments now offers to include them.
+</li><li>
+Lists: a new Lists button in the compose toolbar, and typing "- " or "1. " at the start of a line starts a bulleted or numbered list.
+</li><li>
+The "+" for adding labels now sits before the labels, so it stays put as you add them.
+</li><li>
+New send sounds: Sent Mail now plays Funk by default, and there's a new Whoosh to choose from in Settings › Sounds. If you picked a sound before, you keep it.
+</li></ul>
+<h3>Bug fixes</h3>
+<ul><li>
+Forwarding a message now includes its attachments.
+</li><li>
+Removed the Search button from a conversation's own window. It didn't do anything.
+</li><li>
+Normal Mail links (including from the widget) now open in the right account, and open mail that isn't downloaded yet in its own window.
+</li></ul>]]></description>
+            <pubDate>Sat, 05 Dec 2026 08:59:36 -0500</pubDate>
+            <sparkle:version>99</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.09</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.09/Normal.Mail.1.0.89.09.zip" length="9450865" type="application/octet-stream" sparkle:edSignature="OTWVoxaz/CHVYhSX8+aIcOT9gFW/7r/3p76N9B/IV6q04iJTgMw8rP3Cr0ec7Qh97d8s+e+6/cJgAR1Ws4N+AA=="/>
+        </item>
+        <item>
             <title>1.0.89.08</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -47,33 +84,6 @@ Fixed a sent reply sometimes leaving its draft behind, shown as "Draft" next to 
             <sparkle:shortVersionString>1.0.89.07</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.07/Normal.Mail.1.0.89.07.zip" length="9308745" type="application/octet-stream" sparkle:edSignature="vt87PgDW9cqMQ/Fn6w3wLuuiT53x38po+H9K3M2dj04Ul8PsVtM3te6eA/z2xMuOkjhGkcQ4Bnbu+UFQL2UUBQ=="/>
-        </item>
-        <item>
-            <title>1.0.89.06</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>What's new</h3>
-<ul><li>
-The new senders banner above the message list now has a ✕ to hide it. It comes back only when someone new writes to you.
-</li></ul>
-<h3>Bug fixes</h3>
-<ul><li>
-Fixed clicks that stopped working after expanding a conversation in the message list on macOS 27. Rows, buttons and window resizing could all stop responding until the app was restarted.
-</li><li>
-Clicking in the message list now moves the keyboard there too, so arrow keys and shortcuts act on the list you clicked.
-</li><li>
-Switching mailboxes now clears the search field instead of leaving old search text behind.
-</li><li>
-Fixed the Contacts window's search field flashing when the window opens.
-</li><li>
-Fixed the Translate popup sometimes opening on the wrong message.
-</li></ul>]]></description>
-            <pubDate>Fri, 27 Nov 2026 21:14:47 -0500</pubDate>
-            <sparkle:version>96</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.06</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.06/Normal.Mail.1.0.89.06.zip" length="9279980" type="application/octet-stream" sparkle:edSignature="joocTIMBKEg7ND4DnmhU+nKOfFEWv9ouetmRDo7+OHhIqijedz0onhkv1qarilHtqPzZnMA9GHpWj58bbY3DDg=="/>
         </item>
     </channel>
 </rss>
