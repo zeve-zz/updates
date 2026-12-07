@@ -3,6 +3,27 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.10</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+Snoozed mail now shows under a label called "Snoozed".
+</li><li>
+Right-click › Font › Show Fonts and Show Colors in a message you're writing now open the Fonts and Colors panels and change the selected text.
+</li></ul>
+<h3>What's new</h3>
+<ul><li>
+Adding an account now explains, before Google's sign-in, that we never read your email, and what to click on Google's "unverified app" screen during the beta.
+</li></ul>]]></description>
+            <pubDate>Mon, 07 Dec 2026 11:38:02 -0500</pubDate>
+            <sparkle:version>100</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.10/Normal.Mail.1.0.89.10.zip" length="9479331" type="application/octet-stream" sparkle:edSignature="buato3Cde/6z5skCfefWfWY3QAcubohWR10rJF8RyONUdLF1Onm1BAr2kvmYAZOxuo0rghQA7lT14KeIDj2qAQ=="/>
+        </item>
+        <item>
             <title>1.0.89.09</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -59,31 +80,6 @@ In a conversation opened in its own window, ticking a label in the label picker 
             <sparkle:shortVersionString>1.0.89.08</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.08/Normal.Mail.1.0.89.08.zip" length="9328362" type="application/octet-stream" sparkle:edSignature="Rwa47s6F1ugQn9HgbZnRSld3vGjz+RI1ujiQxkdZZ+L+TDVkwGpgKLGZDFQkaG7iUuk7IzdI/TFBmoLobslhCQ=="/>
-        </item>
-        <item>
-            <title>1.0.89.07</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>What's new</h3>
-<ul><li>
-Sort By › Starred First and Unread First now bring up all your starred or unread mail, not only what was already loaded in the list. A "Finding starred mail…" row shows while it looks.
-</li><li>
-With the reading pane hidden, the toolbar keeps only the buttons that act on the selected messages.
-</li><li>
-Updates now download when you click Install Update, so you always get the newest version instead of one that was downloaded earlier.
-</li><li>
-The license check now includes the app's version number, so we know which versions testers are running.
-</li></ul>
-<h3>Bug fixes</h3>
-<ul><li>
-Fixed a sent reply sometimes leaving its draft behind, shown as "Draft" next to the sent message.
-</li></ul>]]></description>
-            <pubDate>Wed, 02 Dec 2026 11:23:49 -0500</pubDate>
-            <sparkle:version>97</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.07</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.07/Normal.Mail.1.0.89.07.zip" length="9308745" type="application/octet-stream" sparkle:edSignature="vt87PgDW9cqMQ/Fn6w3wLuuiT53x38po+H9K3M2dj04Ul8PsVtM3te6eA/z2xMuOkjhGkcQ4Bnbu+UFQL2UUBQ=="/>
         </item>
     </channel>
 </rss>
