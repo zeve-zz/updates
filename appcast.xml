@@ -3,6 +3,23 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.12</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+Save All: an email with several attachments has a Save All button next to them (also in the right-click menu). Pick a folder and they're all saved there.
+</li><li>
+The "The original has an attachment" bar in a reply now has an × to dismiss it.
+</li></ul>]]></description>
+            <pubDate>Wed, 09 Dec 2026 11:48:51 -0500</pubDate>
+            <sparkle:version>102</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.12/Normal.Mail.1.0.89.12.zip" length="9544889" type="application/octet-stream" sparkle:edSignature="4DCnnwxPYFsY70EGJA6wJA9MCjhYkd07sAFRONAcp7IjfS4T/QAzh3AZobV9VZZcOVwFRkbFAVkQPXSmxK4nDA=="/>
+        </item>
+        <item>
             <title>1.0.89.11</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -39,43 +56,6 @@ Adding an account now explains, before Google's sign-in, that we never read your
             <sparkle:shortVersionString>1.0.89.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.10/Normal.Mail.1.0.89.10.zip" length="9479331" type="application/octet-stream" sparkle:edSignature="buato3Cde/6z5skCfefWfWY3QAcubohWR10rJF8RyONUdLF1Onm1BAr2kvmYAZOxuo0rghQA7lT14KeIDj2qAQ=="/>
-        </item>
-        <item>
-            <title>1.0.89.09</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>From your feedback</h3>
-<ul><li>
-Archive now works in a conversation opened in its own window. It archives the conversation and closes the window, like Trash.
-</li><li>
-Snooze in a conversation's own window: a new toolbar button, and Message › Snooze now works there too.
-</li><li>
-Right-click a conversation in the list to Archive, Snooze or Label it without opening it.
-</li><li>
-Copy Link: right-click a conversation (or use Message › Copy Link) to copy a Gmail link that opens it on the web, or a Normal Mail link that opens it in the app. Handy in task managers and notes.
-</li><li>
-Replying to a message with attachments now offers to include them.
-</li><li>
-Lists: a new Lists button in the compose toolbar, and typing "- " or "1. " at the start of a line starts a bulleted or numbered list.
-</li><li>
-The "+" for adding labels now sits before the labels, so it stays put as you add them.
-</li><li>
-New send sounds: Sent Mail now plays Funk by default, and there's a new Whoosh to choose from in Settings › Sounds. If you picked a sound before, you keep it.
-</li></ul>
-<h3>Bug fixes</h3>
-<ul><li>
-Forwarding a message now includes its attachments.
-</li><li>
-Removed the Search button from a conversation's own window. It didn't do anything.
-</li><li>
-Normal Mail links (including from the widget) now open in the right account, and open mail that isn't downloaded yet in its own window.
-</li></ul>]]></description>
-            <pubDate>Sat, 05 Dec 2026 08:59:36 -0500</pubDate>
-            <sparkle:version>99</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.09</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.09/Normal.Mail.1.0.89.09.zip" length="9450865" type="application/octet-stream" sparkle:edSignature="OTWVoxaz/CHVYhSX8+aIcOT9gFW/7r/3p76N9B/IV6q04iJTgMw8rP3Cr0ec7Qh97d8s+e+6/cJgAR1Ws4N+AA=="/>
         </item>
     </channel>
 </rss>
