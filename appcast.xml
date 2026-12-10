@@ -3,6 +3,21 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.13</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>What's new</h3>
+<ul><li>
+The unread count on the Dock icon and the one in the menu bar are now set separately, in Settings › General › Dock & Menu Bar. Each can count All Inboxes, a single account, or be turned off with None.
+</li></ul>]]></description>
+            <pubDate>Thu, 10 Dec 2026 14:28:58 -0500</pubDate>
+            <sparkle:version>103</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.13/Normal.Mail.1.0.89.13.zip" length="9554512" type="application/octet-stream" sparkle:edSignature="qNu0r5x4wx9nHgQaj3umjEcIJzLVcmNRTNnXKwmZ2fzclAoMqLNRNshDY9D+eqXcMvdjoQVka0AyV6WJ6mutDQ=="/>
+        </item>
+        <item>
             <title>1.0.89.12</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -35,27 +50,6 @@ New testers get one Gmail account during the beta, while Google finishes reviewi
             <sparkle:shortVersionString>1.0.89.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.11/Normal.Mail.1.0.89.11.zip" length="9520937" type="application/octet-stream" sparkle:edSignature="2QQ4WhdLKY/kfwd5G+g1FSrgp8WXpMx5n1qDT6w3A9l4kl65IiziSMoHrXt/m9nTgtpyVO5MnyXJvJ5PI0KaAg=="/>
-        </item>
-        <item>
-            <title>1.0.89.10</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>From your feedback</h3>
-<ul><li>
-Snoozed mail now shows under a label called "Snoozed".
-</li><li>
-Right-click › Font › Show Fonts and Show Colors in a message you're writing now open the Fonts and Colors panels and change the selected text.
-</li></ul>
-<h3>What's new</h3>
-<ul><li>
-Adding an account now explains, before Google's sign-in, that we never read your email, and what to click on Google's "unverified app" screen during the beta.
-</li></ul>]]></description>
-            <pubDate>Mon, 07 Dec 2026 11:38:02 -0500</pubDate>
-            <sparkle:version>100</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.10/Normal.Mail.1.0.89.10.zip" length="9479331" type="application/octet-stream" sparkle:edSignature="buato3Cde/6z5skCfefWfWY3QAcubohWR10rJF8RyONUdLF1Onm1BAr2kvmYAZOxuo0rghQA7lT14KeIDj2qAQ=="/>
         </item>
     </channel>
 </rss>
