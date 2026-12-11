@@ -3,6 +3,27 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.14</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>What's new</h3>
+<ul><li>
+Paste and Match Style (⌥⇧⌘V, in the Edit menu and the right-click menu while writing) pastes just the text, in your email's own font and size.
+</li></ul>
+<h3>Bug fixes</h3>
+<ul><li>
+Choosing "Don't Save" when closing a message now really throws it away. Before, the copy autosaved while you were writing stayed behind as a draft.
+</li><li>
+Deleting a message from an expanded conversation in the message list could crash the app.
+</li></ul>]]></description>
+            <pubDate>Fri, 11 Dec 2026 13:14:40 -0500</pubDate>
+            <sparkle:version>104</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.14/Normal.Mail.1.0.89.14.zip" length="9568502" type="application/octet-stream" sparkle:edSignature="QFFWMWHap9zPmONztRnvggGy7q4/ElAE8XJRm8Qo3D7crqDkhdMMK6+1mkDswXAVCENHpMCZlSe5htoxp32JAA=="/>
+        </item>
+        <item>
             <title>1.0.89.13</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -33,23 +54,6 @@ The "The original has an attachment" bar in a reply now has an × to dismiss it.
             <sparkle:shortVersionString>1.0.89.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.12/Normal.Mail.1.0.89.12.zip" length="9544889" type="application/octet-stream" sparkle:edSignature="4DCnnwxPYFsY70EGJA6wJA9MCjhYkd07sAFRONAcp7IjfS4T/QAzh3AZobV9VZZcOVwFRkbFAVkQPXSmxK4nDA=="/>
-        </item>
-        <item>
-            <title>1.0.89.11</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>What's new</h3>
-<ul><li>
-The beta is opening up: new testers can download Normal Mail and start right away, no signup form. If a lot of people arrive at once, the app puts them on a short waiting list and lets them in by itself.
-</li><li>
-New testers get one Gmail account during the beta, while Google finishes reviewing the app. If you're already testing, nothing changes for you.
-</li></ul>]]></description>
-            <pubDate>Wed, 09 Dec 2026 11:07:04 -0500</pubDate>
-            <sparkle:version>101</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.11</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.11/Normal.Mail.1.0.89.11.zip" length="9520937" type="application/octet-stream" sparkle:edSignature="2QQ4WhdLKY/kfwd5G+g1FSrgp8WXpMx5n1qDT6w3A9l4kl65IiziSMoHrXt/m9nTgtpyVO5MnyXJvJ5PI0KaAg=="/>
         </item>
     </channel>
 </rss>
