@@ -3,6 +3,33 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.15</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+Message List Text Size (in the View menu) makes the sender, subject and preview in the message list bigger: Default, Large, Larger or Largest.
+</li><li>
+You can now customize the toolbar. Choose View › Customize Toolbar… to remove buttons you don't use, such as Privacy Mode, or move them around.
+</li><li>
+The message list has a narrower left margin, so more of each line fits.
+</li><li>
+"Select a conversation" is now centred in the reading pane instead of sitting at the top.
+</li><li>
+In Send Feedback, choosing Feature Request, Question or Other no longer breaks the selector.
+</li></ul>
+<h3>Bug fixes</h3>
+<ul><li>
+In Subscriptions, the Archive and Unsubscribe buttons now line up, and the line between rows runs the full width.
+</li></ul>]]></description>
+            <pubDate>Sun, 13 Dec 2026 14:22:03 -0500</pubDate>
+            <sparkle:version>105</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.15/Normal.Mail.1.0.89.15.zip" length="9589476" type="application/octet-stream" sparkle:edSignature="jpN+PxPHfNDoKhETivrXlJXcH5t8HRbVBujlOMaJnHApEq1lqezv/Ddza/9T42cPKui7kKENQMrSrrxPdg1fCg=="/>
+        </item>
+        <item>
             <title>1.0.89.14</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -37,23 +64,6 @@ The unread count on the Dock icon and the one in the menu bar are now set separa
             <sparkle:shortVersionString>1.0.89.13</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.13/Normal.Mail.1.0.89.13.zip" length="9554512" type="application/octet-stream" sparkle:edSignature="qNu0r5x4wx9nHgQaj3umjEcIJzLVcmNRTNnXKwmZ2fzclAoMqLNRNshDY9D+eqXcMvdjoQVka0AyV6WJ6mutDQ=="/>
-        </item>
-        <item>
-            <title>1.0.89.12</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>From your feedback</h3>
-<ul><li>
-Save All: an email with several attachments has a Save All button next to them (also in the right-click menu). Pick a folder and they're all saved there.
-</li><li>
-The "The original has an attachment" bar in a reply now has an × to dismiss it.
-</li></ul>]]></description>
-            <pubDate>Wed, 09 Dec 2026 11:48:51 -0500</pubDate>
-            <sparkle:version>102</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.12</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.12/Normal.Mail.1.0.89.12.zip" length="9544889" type="application/octet-stream" sparkle:edSignature="4DCnnwxPYFsY70EGJA6wJA9MCjhYkd07sAFRONAcp7IjfS4T/QAzh3AZobV9VZZcOVwFRkbFAVkQPXSmxK4nDA=="/>
         </item>
     </channel>
 </rss>
