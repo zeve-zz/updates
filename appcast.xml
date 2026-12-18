@@ -3,6 +3,21 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.20</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+Companies that publish a verified logo, like JetBlue, Amazon and Best Buy, now show it next to their emails instead of an initial. Your contacts' photos still come first. Turn it off in Settings › General › Show company logos.
+</li></ul>]]></description>
+            <pubDate>Fri, 18 Dec 2026 09:57:19 -0500</pubDate>
+            <sparkle:version>110</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.20</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.20/Normal.Mail.1.0.89.20.zip" length="9776969" type="application/octet-stream" sparkle:edSignature="38WDLYr9CjkNzD0d4E31wJKb52ol6BnN2UYXcDtqr29BuPjqhz3fbj6DBdPg49jKq0bHiwjzGlJdREAMCw+ODA=="/>
+        </item>
+        <item>
             <title>1.0.89.19</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -59,27 +74,6 @@ Settings now says whether Normal Mail already has access to your Google contacts
             <sparkle:shortVersionString>1.0.89.18</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.18/Normal.Mail.1.0.89.18.zip" length="9657999" type="application/octet-stream" sparkle:edSignature="7jA4BH3jwPuX3e0v7MuFhfg74hN8SBUtjoFS2IPl73eOwshPI3Rx4ESwcE14aBZ+unIeTDKMB6FgWm1uWUswAQ=="/>
-        </item>
-        <item>
-            <title>1.0.89.17</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>From your feedback</h3>
-<ul><li>
-Filter Unread no longer shows the same conversation more than once after you delete or read a message, and older unread conversations no longer drop off the list.
-</li><li>
-Fixed an email that kept jittering in the reading pane, switching between two layouts without end.
-</li><li>
-With the system setting "Show scroll bars: Always", the reading pane keeps its scroll bar visible, and scrolling no longer changes an email's layout.
-</li><li>
-You can attach files from the quick reply bar: click the paperclip or drop files onto it.
-</li></ul>]]></description>
-            <pubDate>Mon, 14 Dec 2026 12:19:16 -0500</pubDate>
-            <sparkle:version>107</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.17</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.17/Normal.Mail.1.0.89.17.zip" length="9624837" type="application/octet-stream" sparkle:edSignature="l7vKkX5su/TNf3KXDW5IsZCOYMuc5wSdzlXuRkhhhXtxi3GPhbgFoyLsZbAYuKb/1Qz2GufshiEPmbROhEOCAA=="/>
         </item>
     </channel>
 </rss>
