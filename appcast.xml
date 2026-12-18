@@ -3,6 +3,41 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.19</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+The selected mailbox in the sidebar keeps its icon, white on the blue highlight.
+</li><li>
+You can hide "Updated … ago" at the bottom of the sidebar: Settings › General › Show when mail was last updated in the sidebar.
+</li></ul>
+<h3>What's new</h3>
+<ul><li>
+The message list has been rebuilt to work the way Mail's does. Scrolling, selection and keyboard handling come straight from macOS.
+</li><li>
+Swipe a message left to delete it, or right to archive it. In Spam, swiping right moves it back to the Inbox. Swipe further left to delete straight away.
+</li><li>
+Right-click menus say what they'll do: Star or Unstar, Mark as Read or Mark as Unread.
+</li><li>
+Right-click an older message inside an expanded conversation to reply to or forward that message.
+</li><li>
+Sidebar icons follow Mail: their own colour on the grey highlight and grey when the window is in the background.
+</li><li>
+When you quit with snoozed conversations, you can choose not to be warned again. Scheduled emails still ask.
+</li></ul>
+<h3>Bug fixes</h3>
+<ul><li>
+On macOS 27, messages scrolling under the toolbar are now blurred all the time, instead of only while the pointer is on the toolbar.
+</li></ul>]]></description>
+            <pubDate>Thu, 17 Dec 2026 21:17:35 -0500</pubDate>
+            <sparkle:version>109</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.19/Normal.Mail.1.0.89.19.zip" length="9708158" type="application/octet-stream" sparkle:edSignature="/zbY5onu4SdmvCG+ltGN5dG4sMjSpS5m9ADbJZ7bcNnsLgRtuYgqiDr5Fuqvnzim+BObEdPBUhukmdg+HtTEBA=="/>
+        </item>
+        <item>
             <title>1.0.89.18</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -45,27 +80,6 @@ You can attach files from the quick reply bar: click the paperclip or drop files
             <sparkle:shortVersionString>1.0.89.17</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.17/Normal.Mail.1.0.89.17.zip" length="9624837" type="application/octet-stream" sparkle:edSignature="l7vKkX5su/TNf3KXDW5IsZCOYMuc5wSdzlXuRkhhhXtxi3GPhbgFoyLsZbAYuKb/1Qz2GufshiEPmbROhEOCAA=="/>
-        </item>
-        <item>
-            <title>1.0.89.16</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>From your feedback</h3>
-<ul><li>
-The message list can show each conversation's labels, in the colours you gave them in Gmail. Turn it on with View › Show Labels in Message List.
-</li><li>
-Filter Unread now shows all your unread conversations, not only the ones that were already loaded. It fetches up to 250 per account.
-</li></ul>
-<h3>What's new</h3>
-<ul><li>
-The app no longer keeps a record on your Mac of what you sent (subject and recipients). The old record is deleted when you open this version.
-</li></ul>]]></description>
-            <pubDate>Sun, 13 Dec 2026 18:39:57 -0500</pubDate>
-            <sparkle:version>106</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.16</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.16/Normal.Mail.1.0.89.16.zip" length="9595735" type="application/octet-stream" sparkle:edSignature="gXowHMPM3FlunL8ZgD0N4jYVHTqn8IxR1uz/YOISwc5hEhX4je9zMGiDjuFTKdsqBzzOykkky75NQSPtHn+3Bg=="/>
         </item>
     </channel>
 </rss>
