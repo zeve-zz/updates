@@ -3,6 +3,33 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.21</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+Company logos now sit on a white circle, so they look right in both light and dark mode.
+</li><li>
+Snoozes now follow you between your Macs. Snooze an email on one Mac and your other Macs bring it back at the same time, even if the first one is closed. It uses your own iCloud account, and the snoozes are stored encrypted.
+</li></ul>
+<h3>What's new</h3>
+<ul><li>
+All Snoozed: with more than one account, every snoozed email is in one list under All Accounts, with when each comes back.
+</li></ul>
+<h3>Bug fixes</h3>
+<ul><li>
+Move to Trash on a draft or a single message inside a conversation now removes just that message, not the whole conversation. Drafts offer Discard Draft.
+</li><li>
+A snooze set on another Mac now shows its Snoozed folder within minutes, not only when it ends.
+</li></ul>]]></description>
+            <pubDate>Sat, 19 Dec 2026 08:40:42 -0500</pubDate>
+            <sparkle:version>111</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.21/Normal.Mail.1.0.89.21.zip" length="9863530" type="application/octet-stream" sparkle:edSignature="zqomOQKPtYggZPKRgijGDmQPZ9M4Up4rfr8KenIh1jbL/DzsS0j9zq9RdpQjGpPGvIk17jpzeZMZPz3Gix1pCQ=="/>
+        </item>
+        <item>
             <title>1.0.89.20</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -51,29 +78,6 @@ On macOS 27, messages scrolling under the toolbar are now blurred all the time, 
             <sparkle:shortVersionString>1.0.89.19</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.19/Normal.Mail.1.0.89.19.zip" length="9708158" type="application/octet-stream" sparkle:edSignature="/zbY5onu4SdmvCG+ltGN5dG4sMjSpS5m9ADbJZ7bcNnsLgRtuYgqiDr5Fuqvnzim+BObEdPBUhukmdg+HtTEBA=="/>
-        </item>
-        <item>
-            <title>1.0.89.18</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>From your feedback</h3>
-<ul><li>
-The message list now fades out under the toolbar, so rows no longer cut off sharply at the top.
-</li><li>
-More sounds: Settings › Sounds lists one more built-in sound, and Add Sound… lets you pick your own audio file.
-</li><li>
-Sender photos from your Google contacts now show for people you've emailed, not only saved contacts, and appear sooner after launch. Turn them on in Settings › General.
-</li></ul>
-<h3>Bug fixes</h3>
-<ul><li>
-Settings now says whether Normal Mail already has access to your Google contacts for sender photos.
-</li></ul>]]></description>
-            <pubDate>Tue, 15 Dec 2026 10:02:21 -0500</pubDate>
-            <sparkle:version>108</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.18</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.18/Normal.Mail.1.0.89.18.zip" length="9657999" type="application/octet-stream" sparkle:edSignature="7jA4BH3jwPuX3e0v7MuFhfg74hN8SBUtjoFS2IPl73eOwshPI3Rx4ESwcE14aBZ+unIeTDKMB6FgWm1uWUswAQ=="/>
         </item>
     </channel>
 </rss>
