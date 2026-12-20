@@ -3,6 +3,21 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.22</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+Folded sidebar sections now stay folded after you quit and reopen the app: whole accounts, Smart Inboxes and Labels, separately for each account, like Tools already did.
+</li></ul>]]></description>
+            <pubDate>Sun, 20 Dec 2026 06:28:33 -0500</pubDate>
+            <sparkle:version>112</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.22/Normal.Mail.1.0.89.22.zip" length="9867646" type="application/octet-stream" sparkle:edSignature="j+hVx1xn4CudTaWdAlpwjkN4L7BOi4vkqhkxbZJ43VJnnhio8SLj4Q08CInwHiSuwGhSn8yznhI09r4upo5MDA=="/>
+        </item>
+        <item>
             <title>1.0.89.21</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -43,41 +58,6 @@ Companies that publish a verified logo, like JetBlue, Amazon and Best Buy, now s
             <sparkle:shortVersionString>1.0.89.20</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.20/Normal.Mail.1.0.89.20.zip" length="9776969" type="application/octet-stream" sparkle:edSignature="38WDLYr9CjkNzD0d4E31wJKb52ol6BnN2UYXcDtqr29BuPjqhz3fbj6DBdPg49jKq0bHiwjzGlJdREAMCw+ODA=="/>
-        </item>
-        <item>
-            <title>1.0.89.19</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>From your feedback</h3>
-<ul><li>
-The selected mailbox in the sidebar keeps its icon, white on the blue highlight.
-</li><li>
-You can hide "Updated … ago" at the bottom of the sidebar: Settings › General › Show when mail was last updated in the sidebar.
-</li></ul>
-<h3>What's new</h3>
-<ul><li>
-The message list has been rebuilt to work the way Mail's does. Scrolling, selection and keyboard handling come straight from macOS.
-</li><li>
-Swipe a message left to delete it, or right to archive it. In Spam, swiping right moves it back to the Inbox. Swipe further left to delete straight away.
-</li><li>
-Right-click menus say what they'll do: Star or Unstar, Mark as Read or Mark as Unread.
-</li><li>
-Right-click an older message inside an expanded conversation to reply to or forward that message.
-</li><li>
-Sidebar icons follow Mail: their own colour on the grey highlight and grey when the window is in the background.
-</li><li>
-When you quit with snoozed conversations, you can choose not to be warned again. Scheduled emails still ask.
-</li></ul>
-<h3>Bug fixes</h3>
-<ul><li>
-On macOS 27, messages scrolling under the toolbar are now blurred all the time, instead of only while the pointer is on the toolbar.
-</li></ul>]]></description>
-            <pubDate>Thu, 17 Dec 2026 21:17:35 -0500</pubDate>
-            <sparkle:version>109</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.19</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.19/Normal.Mail.1.0.89.19.zip" length="9708158" type="application/octet-stream" sparkle:edSignature="/zbY5onu4SdmvCG+ltGN5dG4sMjSpS5m9ADbJZ7bcNnsLgRtuYgqiDr5Fuqvnzim+BObEdPBUhukmdg+HtTEBA=="/>
         </item>
     </channel>
 </rss>
