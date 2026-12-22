@@ -3,6 +3,39 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.24</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>What's new</h3>
+<ul><li>
+Click a draft, in the list or in a conversation, to keep writing it. Drafts show what you've typed so far, and the editor has a Discard Draft button.
+</li><li>
+Reply carries on with the draft you already started instead of starting another.
+</li><li>
+Copy buttons for codes, links and tracking numbers now show “Copied”.
+</li><li>
+New testers get their beta key by email: the key window has a “Get a Free Beta Key” link.
+</li></ul>
+<h3>Bug fixes</h3>
+<ul><li>
+Bigger Text (⌘+) no longer spreads the lines of some emails far apart.
+</li><li>
+No second “--” line above a signature that already starts with one.
+</li><li>
+Discard Draft works however many drafts you have, and the draft goes at once.
+</li><li>
+Discarding a draft no longer clears your search.
+</li><li>
+Settings › Accounts: an account's Description saves without pressing Return.
+</li></ul>]]></description>
+            <pubDate>Mon, 21 Dec 2026 20:05:56 -0500</pubDate>
+            <sparkle:version>114</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.24/Normal.Mail.1.0.89.24.zip" length="10019186" type="application/octet-stream" sparkle:edSignature="UZkG4KvEBLMwz2oS66vUHOd6oI2YabGw/gs7BCaqg4Uyl+HJx3Ck69uri49RI4dqC1VcIQESQH9AR1ZsYKtZCg=="/>
+        </item>
+        <item>
             <title>1.0.89.23</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -37,33 +70,6 @@ Folded sidebar sections now stay folded after you quit and reopen the app: whole
             <sparkle:shortVersionString>1.0.89.22</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.22/Normal.Mail.1.0.89.22.zip" length="9867646" type="application/octet-stream" sparkle:edSignature="j+hVx1xn4CudTaWdAlpwjkN4L7BOi4vkqhkxbZJ43VJnnhio8SLj4Q08CInwHiSuwGhSn8yznhI09r4upo5MDA=="/>
-        </item>
-        <item>
-            <title>1.0.89.21</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>From your feedback</h3>
-<ul><li>
-Company logos now sit on a white circle, so they look right in both light and dark mode.
-</li><li>
-Snoozes now follow you between your Macs. Snooze an email on one Mac and your other Macs bring it back at the same time, even if the first one is closed. It uses your own iCloud account, and the snoozes are stored encrypted.
-</li></ul>
-<h3>What's new</h3>
-<ul><li>
-All Snoozed: with more than one account, every snoozed email is in one list under All Accounts, with when each comes back.
-</li></ul>
-<h3>Bug fixes</h3>
-<ul><li>
-Move to Trash on a draft or a single message inside a conversation now removes just that message, not the whole conversation. Drafts offer Discard Draft.
-</li><li>
-A snooze set on another Mac now shows its Snoozed folder within minutes, not only when it ends.
-</li></ul>]]></description>
-            <pubDate>Sat, 19 Dec 2026 08:40:42 -0500</pubDate>
-            <sparkle:version>111</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.21</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.21/Normal.Mail.1.0.89.21.zip" length="9863530" type="application/octet-stream" sparkle:edSignature="zqomOQKPtYggZPKRgijGDmQPZ9M4Up4rfr8KenIh1jbL/DzsS0j9zq9RdpQjGpPGvIk17jpzeZMZPz3Gix1pCQ=="/>
         </item>
     </channel>
 </rss>
