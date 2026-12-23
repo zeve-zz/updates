@@ -3,6 +3,23 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.25</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+Account descriptions (Settings › Accounts) and your reply signature settings (Settings › Signatures) now follow you to your other Macs through iCloud. Set them up once, and they appear on each Mac once it has this update.
+</li><li>
+Labels you made in Gmail now show in their Gmail colours in the message window, as they do in the list.
+</li></ul>]]></description>
+            <pubDate>Wed, 23 Dec 2026 11:16:13 -0500</pubDate>
+            <sparkle:version>115</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.25</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.25/Normal.Mail.1.0.89.25.zip" length="10034325" type="application/octet-stream" sparkle:edSignature="L5ezJYWV2nj2ZOvMY1qG4fS3+0bkufzdxHkmz69mdfP6Gpi54ftkzUO/dlK3/j+H6I6Bag+wqG3gv8Yhav3JBQ=="/>
+        </item>
+        <item>
             <title>1.0.89.24</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -55,21 +72,6 @@ Signatures settings are clearer: each account has its own card with its photo, a
             <sparkle:shortVersionString>1.0.89.23</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.23/Normal.Mail.1.0.89.23.zip" length="9960476" type="application/octet-stream" sparkle:edSignature="2FcKnUw1kbBLx4cF1n/VJS2eH6nFBqlIEfxTKRBJB7ZCnxGrcy7ERNcBeL3pK3H3A1pavykr9n9cnSh6UwtCAA=="/>
-        </item>
-        <item>
-            <title>1.0.89.22</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>From your feedback</h3>
-<ul><li>
-Folded sidebar sections now stay folded after you quit and reopen the app: whole accounts, Smart Inboxes and Labels, separately for each account, like Tools already did.
-</li></ul>]]></description>
-            <pubDate>Sun, 20 Dec 2026 06:28:33 -0500</pubDate>
-            <sparkle:version>112</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.22</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.22/Normal.Mail.1.0.89.22.zip" length="9867646" type="application/octet-stream" sparkle:edSignature="j+hVx1xn4CudTaWdAlpwjkN4L7BOi4vkqhkxbZJ43VJnnhio8SLj4Q08CInwHiSuwGhSn8yznhI09r4upo5MDA=="/>
         </item>
     </channel>
 </rss>
