@@ -3,6 +3,29 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.26</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+Opening a reply from the reply box into its own window no longer turns the To address into a lone quote mark for some senders' names.
+</li><li>
+Deleting emails quickly with the Delete key no longer makes them flash back into the list for a moment.
+</li></ul>
+<h3>Bug fixes</h3>
+<ul><li>
+When an email asks for replies to go to more than one address, each one is now its own recipient.
+</li><li>
+In the sidebar, dragging a mailbox or account onto the one just below it now moves it there.
+</li></ul>]]></description>
+            <pubDate>Thu, 24 Dec 2026 21:34:57 -0500</pubDate>
+            <sparkle:version>116</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.26</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.26/Normal.Mail.1.0.89.26.zip" length="10037456" type="application/octet-stream" sparkle:edSignature="sC9bSUUGof31jMtycWEccZ4AgW32lSMhzE7YYD3XnQiZMDC5v4No7y0VG4WgKBeB2xRnCnrbHhDWALoJa/f7Cg=="/>
+        </item>
+        <item>
             <title>1.0.89.25</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -51,27 +74,6 @@ Settings › Accounts: an account's Description saves without pressing Return.
             <sparkle:shortVersionString>1.0.89.24</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.24/Normal.Mail.1.0.89.24.zip" length="10019186" type="application/octet-stream" sparkle:edSignature="UZkG4KvEBLMwz2oS66vUHOd6oI2YabGw/gs7BCaqg4Uyl+HJx3Ck69uri49RI4dqC1VcIQESQH9AR1ZsYKtZCg=="/>
-        </item>
-        <item>
-            <title>1.0.89.23</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>From your feedback</h3>
-<ul><li>
-You can now turn off conversation grouping: View › Organize by Conversation. With it off, every email gets its own row, and delete, archive, star, labels and snooze act on just that email.
-</li><li>
-Separate signatures for new emails and for replies & forwards. In Settings › Signatures, choose the same signature for replies, a shorter one, or none.
-</li></ul>
-<h3>What's new</h3>
-<ul><li>
-Signatures settings are clearer: each account has its own card with its photo, and the preview shows your signature's formatting, in light and dark mode.
-</li></ul>]]></description>
-            <pubDate>Mon, 21 Dec 2026 10:28:57 -0500</pubDate>
-            <sparkle:version>113</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.23</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.23/Normal.Mail.1.0.89.23.zip" length="9960476" type="application/octet-stream" sparkle:edSignature="2FcKnUw1kbBLx4cF1n/VJS2eH6nFBqlIEfxTKRBJB7ZCnxGrcy7ERNcBeL3pK3H3A1pavykr9n9cnSh6UwtCAA=="/>
         </item>
     </channel>
 </rss>
