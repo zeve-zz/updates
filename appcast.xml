@@ -3,6 +3,27 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.28</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+Tab in a bulleted or numbered list now nests the item under the one above, and Shift-Tab moves it back out.
+</li><li>
+Choose the font new emails start in: Settings › General › Composing › Message font, using the Fonts panel as in Apple Mail. It's shared with your other Macs through iCloud.
+</li></ul>
+<h3>Bug fixes</h3>
+<ul><li>
+A send-as address without a name of its own now goes out under your Google account name, not the account's Description.
+</li></ul>]]></description>
+            <pubDate>Tue, 29 Dec 2026 16:59:02 -0500</pubDate>
+            <sparkle:version>118</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.28/Normal.Mail.1.0.89.28.zip" length="10064716" type="application/octet-stream" sparkle:edSignature="ecnvb4oBHCwE8/O7JawyyfsQYdtbrSVC9pjN5WjR234jrpv/YeCMQVE9coQ0KTkn10wkfyBAoQVb0srR1zJDAg=="/>
+        </item>
+        <item>
             <title>1.0.89.27</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -45,23 +66,6 @@ In the sidebar, dragging a mailbox or account onto the one just below it now mov
             <sparkle:shortVersionString>1.0.89.26</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.26/Normal.Mail.1.0.89.26.zip" length="10037456" type="application/octet-stream" sparkle:edSignature="sC9bSUUGof31jMtycWEccZ4AgW32lSMhzE7YYD3XnQiZMDC5v4No7y0VG4WgKBeB2xRnCnrbHhDWALoJa/f7Cg=="/>
-        </item>
-        <item>
-            <title>1.0.89.25</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>From your feedback</h3>
-<ul><li>
-Account descriptions (Settings › Accounts) and your reply signature settings (Settings › Signatures) now follow you to your other Macs through iCloud. Set them up once, and they appear on each Mac once it has this update.
-</li><li>
-Labels you made in Gmail now show in their Gmail colours in the message window, as they do in the list.
-</li></ul>]]></description>
-            <pubDate>Wed, 23 Dec 2026 11:16:13 -0500</pubDate>
-            <sparkle:version>115</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.25</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.25/Normal.Mail.1.0.89.25.zip" length="10034325" type="application/octet-stream" sparkle:edSignature="L5ezJYWV2nj2ZOvMY1qG4fS3+0bkufzdxHkmz69mdfP6Gpi54ftkzUO/dlK3/j+H6I6Bag+wqG3gv8Yhav3JBQ=="/>
         </item>
     </channel>
 </rss>
