@@ -3,6 +3,21 @@
     <channel>
         <title>Normal Mail</title>
         <item>
+            <title>1.0.89.30</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
+</p>
+<h3>From your feedback</h3>
+<ul><li>
+Dates in the message list follow your region in System Settings, such as day before month where that's the custom.
+</li></ul>]]></description>
+            <pubDate>Fri, 01 Jan 2027 10:37:30 -0500</pubDate>
+            <sparkle:version>120</sparkle:version>
+            <sparkle:shortVersionString>1.0.89.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.30/Normal.Mail.1.0.89.30.zip" length="10068693" type="application/octet-stream" sparkle:edSignature="HPmasrXaXIEjod4f5qke7GoYVv6kdbhYmFvHkR6U63Xlzp/Dnh4CYKPup6r/qFz25xvsk58TOzAn/+VJMdIdCw=="/>
+        </item>
+        <item>
             <title>1.0.89.29</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — please send feedback from Help › Send Feedback.
@@ -41,27 +56,6 @@ A send-as address without a name of its own now goes out under your Google accou
             <sparkle:shortVersionString>1.0.89.28</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.28/Normal.Mail.1.0.89.28.zip" length="10064716" type="application/octet-stream" sparkle:edSignature="ecnvb4oBHCwE8/O7JawyyfsQYdtbrSVC9pjN5WjR234jrpv/YeCMQVE9coQ0KTkn10wkfyBAoQVb0srR1zJDAg=="/>
-        </item>
-        <item>
-            <title>1.0.89.27</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — please send feedback from Help › Send Feedback.
-</p>
-<h3>From your feedback</h3>
-<ul><li>
-Deleting many emails quickly with the Delete key now keeps up, instead of the app falling behind while it refreshes after each one.
-</li></ul>
-<h3>Bug fixes</h3>
-<ul><li>
-All Inboxes and All Snoozed now keep each account's emails with that account. Opening one could show only a short preview and "Couldn't load the full conversation."
-</li><li>
-Sign Out now asks before removing an account.
-</li></ul>]]></description>
-            <pubDate>Mon, 28 Dec 2026 10:17:53 -0500</pubDate>
-            <sparkle:version>117</sparkle:version>
-            <sparkle:shortVersionString>1.0.89.27</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zeve-zz/updates/releases/download/v1.0.89.27/Normal.Mail.1.0.89.27.zip" length="10041705" type="application/octet-stream" sparkle:edSignature="Q1I7BlwCxxaBP7rx2Uzenhj3HcSX5ApQSBRiHF/JDrAtZ5kGmSF7LsBQ1sMThaveDPfWMx+01Kyr98CfhLyKAA=="/>
         </item>
     </channel>
 </rss>
